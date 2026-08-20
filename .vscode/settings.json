@@ -1,0 +1,12 @@
+{
+  // className="..." 같은 문자열 안에서도 타이핑 중 자동완성이 뜨게 함
+  "editor.quickSuggestions": {
+    "strings": "on"
+  },
+  // CSS 파일을 Tailwind CSS 모드로 열어 @theme, @custom-variant 등 v4 문법 지원
+  "files.associations": {
+    "*.css": "tailwindcss"
+  },
+  // cva()/cn()/clsx() 호출 안의 문자열에서도 자동완성·호버·린트 동작
+  "tailwindCSS.classFunctions": ["cva", "cn", "clsx"]
+}
